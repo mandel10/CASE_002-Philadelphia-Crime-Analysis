@@ -1,0 +1,116 @@
+time_period,text_general_code,incident_count
+Afternoon,Thefts,16441
+Afternoon,Other Assaults,10123
+Morning,Thefts,9787
+Evening,Thefts,8725
+Evening,Other Assaults,7340
+Morning,Motor Vehicle Theft,6366
+Morning,Other Assaults,6045
+Afternoon,All Other Offenses,4903
+Evening,All Other Offenses,4847
+Afternoon,Fraud,4500
+Morning,All Other Offenses,4365
+Afternoon,Motor Vehicle Theft,4343
+Morning,Theft from Vehicle,4073
+Morning,Vandalism/Criminal Mischief,3982
+Afternoon,Vandalism/Criminal Mischief,3942
+Afternoon,Theft from Vehicle,3211
+Late Night,Other Assaults,3134
+Evening,Vandalism/Criminal Mischief,2898
+Morning,Fraud,2584
+Late Night,All Other Offenses,2334
+Evening,Motor Vehicle Theft,2303
+Late Night,Thefts,1935
+Late Night,Vandalism/Criminal Mischief,1834
+Afternoon,Aggravated Assault No Firearm,1707
+Evening,Fraud,1682
+Evening,Aggravated Assault No Firearm,1632
+Late Night,Motor Vehicle Theft,1580
+Evening,Theft from Vehicle,1510
+Evening,Weapon Violations,1126
+Afternoon,Burglary Residential,1116
+Morning,Aggravated Assault No Firearm,1099
+Evening,Narcotic / Drug Law Violations,998
+Late Night,Aggravated Assault No Firearm,990
+Late Night,Theft from Vehicle,977
+Morning,Burglary Residential,875
+Afternoon,Narcotic / Drug Law Violations,829
+Evening,Aggravated Assault Firearm,799
+Afternoon,Robbery No Firearm,757
+Evening,Robbery No Firearm,682
+Afternoon,Aggravated Assault Firearm,682
+Evening,Burglary Residential,681
+Morning,Burglary Non-Residential,634
+Afternoon,Weapon Violations,575
+Morning,Narcotic / Drug Law Violations,547
+Late Night,Burglary Residential,450
+Evening,Robbery Firearm,441
+Morning,Robbery No Firearm,422
+Late Night,Aggravated Assault Firearm,405
+Morning,Receiving Stolen Property,404
+Afternoon,Burglary Non-Residential,375
+Afternoon,Receiving Stolen Property,373
+Late Night,Robbery No Firearm,367
+Afternoon,Other Sex Offenses (Not Commercialized),366
+Morning,Aggravated Assault Firearm,365
+Late Night,Robbery Firearm,342
+Morning,Other Sex Offenses (Not Commercialized),332
+Afternoon,Disorderly Conduct,329
+Morning,Weapon Violations,328
+Evening,DRIVING UNDER THE INFLUENCE,312
+Afternoon,Robbery Firearm,310
+Evening,Disorderly Conduct,310
+Late Night,Weapon Violations,291
+Late Night,DRIVING UNDER THE INFLUENCE,281
+Evening,Receiving Stolen Property,260
+Late Night,Burglary Non-Residential,234
+Afternoon,Rape,231
+Late Night,Arson,212
+Morning,Disorderly Conduct,192
+Evening,Other Sex Offenses (Not Commercialized),189
+Evening,Rape,170
+Late Night,Fraud,167
+Morning,Robbery Firearm,164
+Afternoon,Offenses Against Family and Children,139
+Late Night,Receiving Stolen Property,135
+Evening,Burglary Non-Residential,130
+Evening,Arson,127
+Late Night,Disorderly Conduct,124
+Morning,Rape,123
+Afternoon,Arson,120
+Afternoon,DRIVING UNDER THE INFLUENCE,114
+Evening,Prostitution and Commercialized Vice,114
+Late Night,Rape,113
+Morning,Arson,105
+Evening,Offenses Against Family and Children,90
+Morning,DRIVING UNDER THE INFLUENCE,88
+Afternoon,Embezzlement,82
+Evening,Homicide - Criminal,79
+Late Night,Narcotic / Drug Law Violations,77
+Morning,Offenses Against Family and Children,64
+Late Night,Other Sex Offenses (Not Commercialized),63
+Late Night,Homicide - Criminal,63
+Morning,Embezzlement,45
+Morning,Prostitution and Commercialized Vice,44
+Afternoon,Forgery and Counterfeiting,40
+Afternoon,Homicide - Criminal,40
+Morning,Homicide - Criminal,40
+Afternoon,Prostitution and Commercialized Vice,37
+Morning,Vagrancy/Loitering,32
+Morning,Forgery and Counterfeiting,29
+Afternoon,Public Drunkenness,24
+Morning,Public Drunkenness,22
+Late Night,Offenses Against Family and Children,19
+Late Night,Liquor Law Violations,18
+Evening,Embezzlement,16
+Evening,Liquor Law Violations,16
+Evening,Public Drunkenness,16
+Late Night,Prostitution and Commercialized Vice,14
+Evening,Forgery and Counterfeiting,13
+Late Night,Public Drunkenness,11
+Afternoon,Vagrancy/Loitering,4
+Afternoon,Gambling Violations,3
+Evening,Vagrancy/Loitering,3
+Late Night,Forgery and Counterfeiting,2
+Evening,Gambling Violations,1
+Afternoon,Liquor Law Violations,1

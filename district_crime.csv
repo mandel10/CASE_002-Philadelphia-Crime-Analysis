@@ -1,0 +1,562 @@
+dc_dist,text_general_code,incident_count
+1,Thefts,1153
+1,Other Assaults,363
+1,Motor Vehicle Theft,330
+1,Vandalism/Criminal Mischief,258
+1,Theft from Vehicle,243
+1,Fraud,183
+1,All Other Offenses,173
+1,Aggravated Assault No Firearm,59
+1,Burglary Residential,53
+1,Robbery No Firearm,38
+1,Aggravated Assault Firearm,26
+1,Receiving Stolen Property,25
+1,Weapon Violations,24
+1,Burglary Non-Residential,22
+1,Narcotic / Drug Law Violations,15
+1,Robbery Firearm,14
+1,DRIVING UNDER THE INFLUENCE,12
+1,Rape,12
+1,Other Sex Offenses (Not Commercialized),11
+1,Embezzlement,9
+1,Disorderly Conduct,6
+1,Offenses Against Family and Children,3
+1,Arson,2
+1,Homicide - Criminal,2
+1,Forgery and Counterfeiting,1
+2,Thefts,3388
+2,Other Assaults,1308
+2,Motor Vehicle Theft,1029
+2,Vandalism/Criminal Mischief,609
+2,All Other Offenses,511
+2,Theft from Vehicle,511
+2,Fraud,394
+2,Aggravated Assault No Firearm,185
+2,Burglary Residential,119
+2,Aggravated Assault Firearm,102
+2,Robbery No Firearm,102
+2,Robbery Firearm,82
+2,Weapon Violations,69
+2,Receiving Stolen Property,56
+2,Burglary Non-Residential,49
+2,DRIVING UNDER THE INFLUENCE,37
+2,Narcotic / Drug Law Violations,36
+2,Rape,35
+2,Other Sex Offenses (Not Commercialized),27
+2,Arson,15
+2,Embezzlement,13
+2,Offenses Against Family and Children,10
+2,Disorderly Conduct,8
+2,Forgery and Counterfeiting,7
+2,Homicide - Criminal,6
+2,Prostitution and Commercialized Vice,1
+3,Thefts,2079
+3,Other Assaults,921
+3,Theft from Vehicle,839
+3,Motor Vehicle Theft,731
+3,Vandalism/Criminal Mischief,460
+3,Fraud,371
+3,All Other Offenses,335
+3,Aggravated Assault No Firearm,182
+3,Robbery No Firearm,104
+3,Burglary Residential,73
+3,Burglary Non-Residential,64
+3,Robbery Firearm,41
+3,Aggravated Assault Firearm,39
+3,Weapon Violations,37
+3,DRIVING UNDER THE INFLUENCE,33
+3,Narcotic / Drug Law Violations,31
+3,Receiving Stolen Property,31
+3,Other Sex Offenses (Not Commercialized),28
+3,Disorderly Conduct,20
+3,Arson,19
+3,Public Drunkenness,14
+3,Rape,14
+3,Embezzlement,12
+3,Homicide - Criminal,8
+3,Forgery and Counterfeiting,5
+3,Liquor Law Violations,3
+3,Gambling Violations,1
+3,Offenses Against Family and Children,1
+3,Prostitution and Commercialized Vice,1
+5,Thefts,629
+5,Theft from Vehicle,340
+5,Motor Vehicle Theft,307
+5,Other Assaults,290
+5,Vandalism/Criminal Mischief,236
+5,Fraud,115
+5,All Other Offenses,97
+5,Burglary Residential,60
+5,Aggravated Assault No Firearm,33
+5,Burglary Non-Residential,29
+5,Receiving Stolen Property,11
+5,Robbery No Firearm,11
+5,Other Sex Offenses (Not Commercialized),10
+5,Rape,9
+5,Disorderly Conduct,7
+5,DRIVING UNDER THE INFLUENCE,6
+5,Arson,5
+5,Weapon Violations,5
+5,Embezzlement,4
+5,Forgery and Counterfeiting,4
+5,Homicide - Criminal,4
+5,Robbery Firearm,4
+5,Aggravated Assault Firearm,3
+5,Narcotic / Drug Law Violations,1
+5,Offenses Against Family and Children,1
+7,Thefts,1029
+7,Motor Vehicle Theft,611
+7,Other Assaults,537
+7,Theft from Vehicle,384
+7,Fraud,309
+7,All Other Offenses,283
+7,Vandalism/Criminal Mischief,226
+7,Aggravated Assault No Firearm,64
+7,Burglary Residential,51
+7,DRIVING UNDER THE INFLUENCE,34
+7,Receiving Stolen Property,26
+7,Burglary Non-Residential,22
+7,Aggravated Assault Firearm,21
+7,Robbery Firearm,16
+7,Other Sex Offenses (Not Commercialized),14
+7,Robbery No Firearm,13
+7,Weapon Violations,9
+7,Rape,7
+7,Arson,6
+7,Narcotic / Drug Law Violations,5
+7,Embezzlement,3
+7,Forgery and Counterfeiting,3
+7,Offenses Against Family and Children,2
+7,Prostitution and Commercialized Vice,2
+7,Disorderly Conduct,1
+7,Homicide - Criminal,1
+8,Thefts,1908
+8,Other Assaults,1002
+8,All Other Offenses,706
+8,Motor Vehicle Theft,687
+8,Vandalism/Criminal Mischief,395
+8,Theft from Vehicle,323
+8,Fraud,317
+8,Aggravated Assault No Firearm,167
+8,Burglary Residential,81
+8,Burglary Non-Residential,54
+8,Robbery No Firearm,47
+8,Aggravated Assault Firearm,38
+8,Arson,32
+8,Receiving Stolen Property,28
+8,DRIVING UNDER THE INFLUENCE,27
+8,Narcotic / Drug Law Violations,26
+8,Robbery Firearm,25
+8,Other Sex Offenses (Not Commercialized),24
+8,Weapon Violations,20
+8,Rape,15
+8,Liquor Law Violations,9
+8,Embezzlement,7
+8,Prostitution and Commercialized Vice,6
+8,Offenses Against Family and Children,5
+8,Disorderly Conduct,4
+8,Forgery and Counterfeiting,4
+8,Homicide - Criminal,4
+8,Public Drunkenness,2
+9,Thefts,4834
+9,Other Assaults,1909
+9,All Other Offenses,1131
+9,Fraud,991
+9,Vandalism/Criminal Mischief,931
+9,Motor Vehicle Theft,889
+9,Theft from Vehicle,879
+9,Aggravated Assault No Firearm,340
+9,Robbery No Firearm,265
+9,Burglary Non-Residential,262
+9,Burglary Residential,144
+9,Disorderly Conduct,136
+9,Robbery Firearm,76
+9,Weapon Violations,72
+9,Aggravated Assault Firearm,69
+9,Narcotic / Drug Law Violations,66
+9,Other Sex Offenses (Not Commercialized),51
+9,Receiving Stolen Property,51
+9,DRIVING UNDER THE INFLUENCE,41
+9,Arson,39
+9,Rape,32
+9,Embezzlement,13
+9,Forgery and Counterfeiting,10
+9,Homicide - Criminal,6
+9,Prostitution and Commercialized Vice,4
+9,Public Drunkenness,3
+9,Liquor Law Violations,2
+9,Offenses Against Family and Children,1
+9,Vagrancy/Loitering,1
+12,Thefts,1723
+12,Other Assaults,1645
+12,Motor Vehicle Theft,790
+12,All Other Offenses,771
+12,Vandalism/Criminal Mischief,766
+12,Theft from Vehicle,432
+12,Fraud,400
+12,Aggravated Assault No Firearm,370
+12,Burglary Residential,231
+12,Aggravated Assault Firearm,164
+12,Weapon Violations,153
+12,Receiving Stolen Property,123
+12,Robbery No Firearm,120
+12,Burglary Non-Residential,67
+12,Robbery Firearm,66
+12,DRIVING UNDER THE INFLUENCE,58
+12,Other Sex Offenses (Not Commercialized),35
+12,Rape,31
+12,Arson,28
+12,Narcotic / Drug Law Violations,27
+12,Disorderly Conduct,21
+12,Homicide - Criminal,20
+12,Embezzlement,8
+12,Prostitution and Commercialized Vice,7
+12,Offenses Against Family and Children,4
+12,Liquor Law Violations,2
+12,Forgery and Counterfeiting,1
+12,Public Drunkenness,1
+14,Other Assaults,1883
+14,Thefts,1677
+14,Motor Vehicle Theft,949
+14,Vandalism/Criminal Mischief,895
+14,All Other Offenses,644
+14,Fraud,584
+14,Theft from Vehicle,515
+14,Aggravated Assault No Firearm,292
+14,Offenses Against Family and Children,184
+14,Narcotic / Drug Law Violations,174
+14,Burglary Residential,164
+14,Weapon Violations,129
+14,Aggravated Assault Firearm,125
+14,Robbery No Firearm,81
+14,Robbery Firearm,66
+14,Burglary Non-Residential,53
+14,Receiving Stolen Property,49
+14,Other Sex Offenses (Not Commercialized),35
+14,Rape,30
+14,Arson,28
+14,DRIVING UNDER THE INFLUENCE,28
+14,Forgery and Counterfeiting,17
+14,Homicide - Criminal,10
+14,Disorderly Conduct,9
+14,Embezzlement,3
+14,Liquor Law Violations,1
+14,Public Drunkenness,1
+15,Thefts,3227
+15,Other Assaults,2097
+15,Motor Vehicle Theft,1378
+15,All Other Offenses,1103
+15,Vandalism/Criminal Mischief,877
+15,Theft from Vehicle,803
+15,Fraud,698
+15,Aggravated Assault No Firearm,431
+15,Aggravated Assault Firearm,210
+15,Burglary Residential,205
+15,Weapon Violations,199
+15,Robbery No Firearm,173
+15,Receiving Stolen Property,139
+15,Narcotic / Drug Law Violations,116
+15,Robbery Firearm,116
+15,Burglary Non-Residential,83
+15,Other Sex Offenses (Not Commercialized),63
+15,DRIVING UNDER THE INFLUENCE,54
+15,Rape,52
+15,Disorderly Conduct,48
+15,Arson,41
+15,Homicide - Criminal,12
+15,Prostitution and Commercialized Vice,8
+15,Embezzlement,7
+15,Forgery and Counterfeiting,7
+15,Offenses Against Family and Children,7
+15,Liquor Law Violations,2
+15,Vagrancy/Loitering,2
+16,Other Assaults,1031
+16,Thefts,898
+16,All Other Offenses,538
+16,Vandalism/Criminal Mischief,453
+16,Motor Vehicle Theft,351
+16,Theft from Vehicle,269
+16,Aggravated Assault No Firearm,236
+16,Fraud,234
+16,Burglary Residential,151
+16,Aggravated Assault Firearm,106
+16,Weapon Violations,90
+16,Robbery No Firearm,80
+16,Disorderly Conduct,60
+16,Prostitution and Commercialized Vice,38
+16,Narcotic / Drug Law Violations,37
+16,Receiving Stolen Property,34
+16,Arson,30
+16,Burglary Non-Residential,29
+16,DRIVING UNDER THE INFLUENCE,29
+16,Robbery Firearm,27
+16,Other Sex Offenses (Not Commercialized),26
+16,Rape,26
+16,Homicide - Criminal,10
+16,Offenses Against Family and Children,7
+16,Forgery and Counterfeiting,2
+16,Liquor Law Violations,2
+16,Public Drunkenness,2
+16,Embezzlement,1
+17,Thefts,1585
+17,All Other Offenses,805
+17,Other Assaults,596
+17,Vandalism/Criminal Mischief,358
+17,Theft from Vehicle,353
+17,Motor Vehicle Theft,318
+17,Fraud,248
+17,Aggravated Assault No Firearm,92
+17,Burglary Residential,79
+17,Robbery No Firearm,45
+17,Burglary Non-Residential,41
+17,Offenses Against Family and Children,39
+17,Aggravated Assault Firearm,37
+17,Receiving Stolen Property,26
+17,Weapon Violations,26
+17,Robbery Firearm,24
+17,Other Sex Offenses (Not Commercialized),21
+17,Arson,15
+17,DRIVING UNDER THE INFLUENCE,13
+17,Rape,12
+17,Narcotic / Drug Law Violations,9
+17,Disorderly Conduct,8
+17,Homicide - Criminal,6
+17,Embezzlement,4
+17,Forgery and Counterfeiting,2
+17,Vagrancy/Loitering,1
+18,Thefts,1709
+18,Other Assaults,1073
+18,Fraud,695
+18,Vandalism/Criminal Mischief,661
+18,Motor Vehicle Theft,548
+18,All Other Offenses,506
+18,Theft from Vehicle,273
+18,Aggravated Assault No Firearm,256
+18,Burglary Residential,137
+18,Weapon Violations,122
+18,Aggravated Assault Firearm,118
+18,Robbery No Firearm,115
+18,Robbery Firearm,64
+18,Burglary Non-Residential,59
+18,Narcotic / Drug Law Violations,45
+18,Rape,45
+18,DRIVING UNDER THE INFLUENCE,36
+18,Other Sex Offenses (Not Commercialized),34
+18,Receiving Stolen Property,34
+18,Disorderly Conduct,33
+18,Arson,24
+18,Homicide - Criminal,8
+18,Offenses Against Family and Children,8
+18,Embezzlement,3
+18,Forgery and Counterfeiting,2
+19,Other Assaults,2414
+19,Thefts,1941
+19,All Other Offenses,903
+19,Vandalism/Criminal Mischief,845
+19,Motor Vehicle Theft,711
+19,Fraud,414
+19,Theft from Vehicle,386
+19,Aggravated Assault No Firearm,346
+19,Burglary Residential,192
+19,Weapon Violations,181
+19,Aggravated Assault Firearm,169
+19,Robbery No Firearm,101
+19,Robbery Firearm,77
+19,Receiving Stolen Property,72
+19,Burglary Non-Residential,61
+19,Narcotic / Drug Law Violations,53
+19,DRIVING UNDER THE INFLUENCE,45
+19,Disorderly Conduct,40
+19,Rape,35
+19,Other Sex Offenses (Not Commercialized),33
+19,Arson,18
+19,Homicide - Criminal,13
+19,Embezzlement,10
+19,Offenses Against Family and Children,7
+19,Prostitution and Commercialized Vice,7
+19,Forgery and Counterfeiting,6
+19,Liquor Law Violations,3
+22,Other Assaults,2420
+22,Thefts,1673
+22,Vandalism/Criminal Mischief,1084
+22,All Other Offenses,1054
+22,Motor Vehicle Theft,999
+22,Theft from Vehicle,673
+22,Fraud,651
+22,Aggravated Assault No Firearm,492
+22,Burglary Residential,453
+22,Weapon Violations,237
+22,Aggravated Assault Firearm,225
+22,Robbery No Firearm,203
+22,Narcotic / Drug Law Violations,194
+22,Disorderly Conduct,139
+22,Robbery Firearm,101
+22,DRIVING UNDER THE INFLUENCE,74
+22,Burglary Non-Residential,71
+22,Rape,71
+22,Receiving Stolen Property,63
+22,Arson,48
+22,Other Sex Offenses (Not Commercialized),43
+22,Homicide - Criminal,29
+22,Embezzlement,7
+22,Offenses Against Family and Children,3
+22,Public Drunkenness,2
+24,All Other Offenses,2339
+24,Thefts,1933
+24,Other Assaults,1336
+24,Narcotic / Drug Law Violations,1014
+24,Motor Vehicle Theft,668
+24,Vandalism/Criminal Mischief,664
+24,Fraud,500
+24,Aggravated Assault No Firearm,421
+24,Theft from Vehicle,337
+24,Disorderly Conduct,285
+24,Weapon Violations,229
+24,Robbery No Firearm,190
+24,Burglary Residential,183
+24,Aggravated Assault Firearm,167
+24,Burglary Non-Residential,110
+24,Receiving Stolen Property,99
+24,Robbery Firearm,81
+24,DRIVING UNDER THE INFLUENCE,78
+24,Arson,59
+24,Prostitution and Commercialized Vice,48
+24,Rape,42
+24,Public Drunkenness,40
+24,Other Sex Offenses (Not Commercialized),34
+24,Vagrancy/Loitering,30
+24,Homicide - Criminal,21
+24,Embezzlement,9
+24,Offenses Against Family and Children,6
+24,Forgery and Counterfeiting,1
+24,Liquor Law Violations,1
+25,All Other Offenses,2647
+25,Other Assaults,1634
+25,Thefts,1205
+25,Vandalism/Criminal Mischief,709
+25,Motor Vehicle Theft,615
+25,Aggravated Assault No Firearm,482
+25,Theft from Vehicle,402
+25,Fraud,388
+25,Other Sex Offenses (Not Commercialized),356
+25,Narcotic / Drug Law Violations,266
+25,Aggravated Assault Firearm,219
+25,Weapon Violations,216
+25,Burglary Residential,178
+25,Robbery No Firearm,157
+25,Robbery Firearm,109
+25,Receiving Stolen Property,83
+25,Burglary Non-Residential,76
+25,DRIVING UNDER THE INFLUENCE,76
+25,Arson,70
+25,Rape,59
+25,Prostitution and Commercialized Vice,48
+25,Disorderly Conduct,40
+25,Homicide - Criminal,25
+25,Offenses Against Family and Children,8
+25,Embezzlement,6
+25,Liquor Law Violations,5
+25,Forgery and Counterfeiting,1
+26,Thefts,1390
+26,Motor Vehicle Theft,1070
+26,Other Assaults,1020
+26,Theft from Vehicle,887
+26,Vandalism/Criminal Mischief,655
+26,All Other Offenses,458
+26,Fraud,352
+26,Aggravated Assault No Firearm,214
+26,Burglary Residential,188
+26,Burglary Non-Residential,137
+26,Robbery No Firearm,108
+26,Weapon Violations,88
+26,Aggravated Assault Firearm,81
+26,Robbery Firearm,77
+26,Receiving Stolen Property,61
+26,Narcotic / Drug Law Violations,55
+26,Prostitution and Commercialized Vice,38
+26,Other Sex Offenses (Not Commercialized),33
+26,Arson,27
+26,DRIVING UNDER THE INFLUENCE,26
+26,Disorderly Conduct,26
+26,Rape,22
+26,Embezzlement,6
+26,Public Drunkenness,6
+26,Homicide - Criminal,5
+26,Forgery and Counterfeiting,3
+26,Offenses Against Family and Children,3
+26,Vagrancy/Loitering,1
+35,Other Assaults,1627
+35,Thefts,1163
+35,Motor Vehicle Theft,940
+35,Vandalism/Criminal Mischief,785
+35,All Other Offenses,771
+35,Fraud,541
+35,Theft from Vehicle,424
+35,Aggravated Assault No Firearm,396
+35,Narcotic / Drug Law Violations,230
+35,Burglary Residential,168
+35,Weapon Violations,166
+35,Aggravated Assault Firearm,155
+35,Robbery No Firearm,139
+35,Robbery Firearm,110
+35,Receiving Stolen Property,79
+35,Rape,50
+35,DRIVING UNDER THE INFLUENCE,45
+35,Burglary Non-Residential,33
+35,Other Sex Offenses (Not Commercialized),33
+35,Arson,30
+35,Disorderly Conduct,20
+35,Homicide - Criminal,18
+35,Offenses Against Family and Children,7
+35,Embezzlement,6
+35,Forgery and Counterfeiting,4
+35,Vagrancy/Loitering,4
+35,Gambling Violations,3
+35,Liquor Law Violations,3
+35,Public Drunkenness,1
+39,Other Assaults,1480
+39,Thefts,1279
+39,Vandalism/Criminal Mischief,753
+39,All Other Offenses,636
+39,Motor Vehicle Theft,634
+39,Theft from Vehicle,472
+39,Fraud,459
+39,Aggravated Assault No Firearm,365
+39,Weapon Violations,238
+39,Burglary Residential,212
+39,Aggravated Assault Firearm,177
+39,Robbery No Firearm,135
+39,Robbery Firearm,81
+39,Receiving Stolen Property,79
+39,Burglary Non-Residential,50
+39,Narcotic / Drug Law Violations,41
+39,DRIVING UNDER THE INFLUENCE,40
+39,Other Sex Offenses (Not Commercialized),37
+39,Rape,37
+39,Arson,28
+39,Disorderly Conduct,16
+39,Homicide - Criminal,14
+39,Embezzlement,7
+39,Offenses Against Family and Children,6
+39,Forgery and Counterfeiting,4
+39,Liquor Law Violations,2
+39,Prostitution and Commercialized Vice,1
+39,Public Drunkenness,1
+77,Thefts,465
+77,Fraud,89
+77,Other Assaults,56
+77,All Other Offenses,38
+77,Motor Vehicle Theft,37
+77,Vandalism/Criminal Mischief,36
+77,Disorderly Conduct,28
+77,Theft from Vehicle,26
+77,Narcotic / Drug Law Violations,10
+77,Weapon Violations,10
+77,Aggravated Assault No Firearm,5
+77,Embezzlement,5
+77,DRIVING UNDER THE INFLUENCE,3
+77,Receiving Stolen Property,3
+77,Other Sex Offenses (Not Commercialized),2
+77,Burglary Non-Residential,1
+77,Rape,1
+77,Robbery No Firearm,1
